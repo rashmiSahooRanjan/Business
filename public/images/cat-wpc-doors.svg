@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" role="img" aria-label="WPC Doors &amp; Windows">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FAF7F1"/>
+      <stop offset="100%" stop-color="#ECE7DE"/>
+    </linearGradient>
+    <filter id="shadow" x="-10%" y="-10%" width="120%" height="120%">
+      <feDropShadow dx="0" dy="14" stdDeviation="16" flood-color="#1E1D1B" flood-opacity="0.11"/>
+    </filter>
+  </defs>
+  <rect width="800" height="600" fill="url(#bg)"/>
+  <rect x="28" y="28" width="744" height="544" fill="none" stroke="#D8CEBE" stroke-width="1"/>
+  <g>
+    <g filter="url(#shadow)">
+      <!-- Main Door Elevation -->
+      <rect x="156" y="74" width="232" height="368" rx="4" fill="#433830"/>
+      <rect x="174" y="92" width="196" height="350" fill="#8E6545"/>
+      <rect x="192" y="112" width="14" height="310" fill="#775237" opacity="0.72"/><rect x="216" y="112" width="14" height="310" fill="#775237" opacity="0.72"/><rect x="240" y="112" width="14" height="310" fill="#775237" opacity="0.72"/><rect x="264" y="112" width="14" height="310" fill="#775237" opacity="0.72"/><rect x="288" y="112" width="14" height="310" fill="#775237" opacity="0.72"/><rect x="312" y="112" width="14" height="310" fill="#775237" opacity="0.72"/><rect x="336" y="112" width="14" height="310" fill="#775237" opacity="0.72"/>
+      <rect x="342" y="256" width="8" height="44" rx="4" fill="#CBA96D"/>
+      <!-- Companion Window Frame -->
+      <rect x="444" y="128" width="212" height="232" rx="4" fill="#2E2C2A"/>
+      <rect x="462" y="146" width="84" height="196" fill="#DCE5EC" opacity="0.75"/>
+      <rect x="554" y="146" width="84" height="196" fill="#CED9E2" opacity="0.68"/>
+      <line x1="462" y1="244" x2="638" y2="244" stroke="#2E2C2A" stroke-width="5"/>
+      <polygon points="462,146 510,146 462,216" fill="#FFFFFF" opacity="0.35"/>
+      <polygon points="554,146 602,146 554,216" fill="#FFFFFF" opacity="0.28"/>
+      <rect x="424" y="360" width="252" height="14" rx="2" fill="#D5CBB9"/>
+    </g></g>
+  <text x="58" y="518" font-family="Georgia, serif" font-size="27" font-weight="600" fill="#1E1D1B">WPC Doors &amp; Windows</text>
+  <text x="58" y="544" font-family="'Segoe UI', Arial, sans-serif" font-size="13" letter-spacing="2.2" fill="#6B4930">MOISTURE &amp; TERMITE-RESISTANT PROFILES</text>
+  <line x1="58" y1="486" x2="132" y2="486" stroke="#B38E4F" stroke-width="2"/>
+</svg>

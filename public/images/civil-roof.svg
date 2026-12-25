@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" role="img" aria-label="Roof Construction">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FAF7F1"/>
+      <stop offset="100%" stop-color="#ECE5DB"/>
+    </linearGradient>
+    <filter id="sh" x="-10%" y="-10%" width="120%" height="120%">
+      <feDropShadow dx="0" dy="12" stdDeviation="14" flood-color="#1E1D1B" flood-opacity="0.11"/>
+    </filter>
+  </defs>
+  <rect width="800" height="600" fill="url(#bg)"/>
+  <rect x="26" y="26" width="748" height="548" fill="none" stroke="#D8CEBE" stroke-width="1"/>
+  <g filter="url(#sh)">
+    <rect x="108" y="346" width="584" height="72" rx="2" fill="#EFEAE1" stroke="#C6BBA8"/>
+    <polygon points="90,262 400,118 710,262 710,290 90,290" fill="#7A5033" stroke="#53351F" stroke-width="1.5"/>
+    <polygon points="118,262 400,132 682,262" fill="#A16E4B"/>
+    <rect x="90" y="286" width="620" height="28" fill="#3B3835"/>
+    <rect x="132" y="314" width="536" height="32" fill="#CFC7B9" stroke="#ABA190"/>
+    <line x1="184" y1="224" x2="616" y2="224" stroke="#E5CEAF" stroke-width="1.5" opacity="0.5"/>
+    <line x1="256" y1="188" x2="544" y2="188" stroke="#E5CEAF" stroke-width="1.5" opacity="0.5"/>
+    <rect x="242" y="346" width="90" height="72" fill="#DCE4EB" stroke="#3B3835" stroke-width="2"/>
+    <rect x="468" y="346" width="90" height="72" fill="#DCE4EB" stroke="#3B3835" stroke-width="2"/></g>
+  <line x1="56" y1="484" x2="126" y2="484" stroke="#B38E4F" stroke-width="2.2"/>
+  <text x="56" y="516" font-family="Georgia, serif" font-size="25" font-weight="600" fill="#1E1D1B">Roof Construction</text>
+  <text x="56" y="542" font-family="'Segoe UI', Arial, sans-serif" font-size="12" letter-spacing="2" fill="#5C3A23">CIVIL WORK · RCC SLAB, PARAPET AND EXTENSIONS</text>
+</svg>

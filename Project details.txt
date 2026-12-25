@@ -1,0 +1,724 @@
+# PROJECT: SAHOO INTERIOR SOLUTION
+## Complete Professional Business Website Development
+
+### 1. ROLE AND RESPONSIBILITY
+
+Act as a senior full-stack software engineer, UI/UX designer, frontend developer, backend developer, database architect, cybersecurity engineer, and SEO specialist.
+
+Your responsibility is to independently design, develop, test, and deliver a complete production-ready business website for:
+
+**Business Name: SAHOO INTERIOR SOLUTION**
+
+This must be a real, functional, professional website that looks like it was designed by an experienced human web designer.
+
+Do NOT create a basic student project, generic AI-generated template, simple landing page, or unfinished frontend.
+
+Build the complete project with:
+- Professional UI/UX.
+- Frontend and backend.
+- Database integration.
+- Product and service management.
+- WhatsApp integration.
+- Email integration.
+- Two business owner profile sections.
+- Google SEO and local SEO.
+- Security protections.
+- Responsive design.
+- Deployment documentation.
+
+Do not stop after creating the homepage. Complete the entire application.
+
+---
+
+### 2. BUSINESS INFORMATION
+
+Business name: SAHOO INTERIOR SOLUTION
+
+Business type: Interior solutions, building materials, hardware, home improvement, and related products and services.
+
+Business categories:
+
+1. Interior Solutions
+2. Colours and Paints
+3. Plywood
+4. Laminates
+5. Decorative Materials (Deco)
+6. Melamine Polish
+7. WPC Doors and Windows
+8. Aluminium Works
+9. Electrical Products and Services
+10. PVC and Water Pipes / Plumbing Materials
+11. CCTV Cameras and Installation
+
+Use editable business information.
+
+Do not invent:
+- Business address.
+- Phone numbers.
+- Email addresses.
+- Owner names.
+- Owner photographs.
+- Customer reviews.
+- Certifications.
+- Business registration information.
+
+Create clearly marked placeholders wherever information is missing.
+
+---
+
+### 3. TECHNOLOGY STACK
+
+Use the following technology stack.
+the logo of the  business is present in the sahoo interior format.pdf. this logo you create and add. 
+
+Frontend:
+- React.js.
+- Next.js preferred for SEO-friendly React rendering.
+- TypeScript.
+- Tailwind CSS.
+- Framer Motion.
+- Lucide React icons.
+
+Backend:
+- Node.js.
+- Next.js API routes or a secure Express.js backend.
+- REST API architecture.
+
+Database:
+- MongoDB Atlas.
+- Mongoose.
+
+Other technologies:
+- Git and GitHub.
+- Vercel or Render deployment.
+- Cloudinary or another suitable image-storage solution.
+- Nodemailer or a secure email delivery provider.
+- Zod for validation.
+
+Prefer free and open-source technologies. Do not require paid AI APIs, Gemini, Claude, or other paid AI services.
+
+Use stable, compatible package versions.
+
+---
+
+### 4. DESIGN AND USER EXPERIENCE
+
+Create a premium, modern, professional interior solutions business website.
+
+Design requirements:
+
+- Human-designed visual appearance.
+- Premium typography.
+- Consistent spacing.
+- Attractive colour combinations.
+- Professional photographs.
+- Beautiful product cards.
+- Smooth animations.
+- Subtle hover effects.
+- Professional navigation.
+- Excellent readability.
+- Consistent buttons and icons.
+- Well-designed footer.
+
+Suggested colour palette:
+- Warm white.
+- Charcoal.
+- Natural wood brown.
+- Beige.
+- Subtle gold accents.
+
+Avoid:
+- Generic AI website appearance.
+- Excessive gradients.
+- Excessive animations.
+- Unnecessary glassmorphism.
+- Too many colours.
+- Random emojis.
+- Unprofessional stock illustrations.
+- Overcrowded layouts.
+
+The website should feel like a real established interior solutions business.
+
+---
+
+### 5. WEBSITE PAGES
+
+Create the following complete pages.
+
+#### A. HOME PAGE
+
+The homepage must contain:
+
+1. Professional navigation bar.
+2. Business logo and name.
+3. Attractive hero section.
+4. Business introduction.
+5. Shop our products section.
+6. Featured services.
+7. Why choose us section.
+8. Business owner introduction.
+9. Recent project gallery.
+10. Customer enquiry section.
+11. WhatsApp contact button.
+12. Email contact button.
+13. Business location section.
+14. Professional footer.
+
+Hero heading:
+
+"Complete Interior & Home Improvement Solutions Under One Roof"
+
+Hero description:
+
+"Discover quality plywood, laminates, colours, WPC doors and windows, aluminium works, electrical products, plumbing materials, CCTV solutions and more at Sahoo Interior Solution."
+
+Primary buttons:
+- Explore Our Products
+- Contact Us on WhatsApp
+
+Do not make unsupported claims such as being the best or number one in the area.
+
+#### B. ABOUT US PAGE
+
+Include:
+- Business introduction.
+- Business mission.
+- Business vision.
+- Our services.
+- Our commitment to customers.
+- Two owner profile cards.
+
+OWNER PROFILE 1:
+- Owner photograph placeholder.
+- Owner name placeholder.
+- Designation placeholder.
+- Short biography placeholder.
+
+OWNER PROFILE 2:
+- Owner photograph placeholder.
+- Owner name placeholder.
+- Designation placeholder.
+- Short biography placeholder.
+
+Create a premium layout for both owners.
+
+Use uploaded real photographs. Do not generate fake owner photographs.
+
+#### C. PRODUCTS AND SERVICES PAGE
+
+Display all business categories.
+
+Each category should have:
+- Category name.
+- Professional photograph.
+- Description.
+- Product information.
+- View details button.
+- WhatsApp enquiry button.
+
+Create individual category pages or dynamically generated category detail pages.
+
+Customers must be able to browse categories easily.
+
+#### D. GALLERY PAGE
+
+Include:
+- Interior work photographs.
+- Plywood and laminate photographs.
+- Aluminium work photographs.
+- WPC doors and windows.
+- CCTV installation photographs.
+- Electrical and plumbing work.
+
+Provide category filters.
+
+Create a responsive image gallery with a lightbox.
+
+Only display real business photographs or properly licensed illustrative images. Clearly distinguish sample imagery from actual completed projects.
+
+#### E. CONTACT PAGE
+
+Include:
+- Business name.
+- Address.
+- Phone number.
+- Email address.
+- WhatsApp contact.
+- Google Maps location.
+- Contact form.
+
+Contact form fields:
+- Customer name.
+- Phone number.
+- Email.
+- Required product/service.
+- Message.
+
+Include validation and clear success/error messages.
+
+#### F. GET A QUOTE PAGE
+
+Allow customers to submit a quotation request.
+
+Fields:
+- Customer name.
+- Mobile number.
+- Email.
+- Product/service category.
+- Product description.
+- Quantity.
+- Location.
+- Additional message.
+
+Save enquiries in MongoDB.
+
+Provide WhatsApp and email follow-up options.
+
+---
+
+### 6. WHATSAPP INTEGRATION
+
+Implement a floating WhatsApp button throughout the website.
+
+Use the official WhatsApp click-to-chat URL format:
+
+https://wa.me/COUNTRYCODEPHONENUMBER
+
+Use a configurable business phone number.
+
+When a customer clicks an enquiry button, automatically prepare a message.
+
+Example:
+
+"Hello Sahoo Interior Solution, I am interested in your plywood products. Please share the product details and price."
+
+Create different enquiry messages for different categories.
+
+Do not hardcode an unverified phone number.
+
+---
+
+### 7. EMAIL INTEGRATION
+
+Provide professional email contact functionality.
+
+Include:
+- Contact enquiry email.
+- Product enquiry email.
+- Quotation request email.
+
+Use a secure backend email service.
+
+Never expose SMTP passwords, API keys, or email credentials in frontend code.
+
+Validate and sanitize all submitted information.
+
+Show clear submission status.
+
+---
+
+### 8. ADMIN DASHBOARD
+
+Create a protected admin dashboard.
+
+Admin functionality:
+
+1. Secure admin login.
+2. Dashboard overview.
+3. Add products.
+4. Edit products.
+5. Delete products.
+6. Manage categories.
+7. Upload product photographs.
+8. Manage gallery images.
+9. Manage owner profiles.
+10. View customer enquiries.
+11. View quotation requests.
+12. Update enquiry status.
+13. Manage business contact information.
+14. Manage website SEO settings.
+
+Only authorized administrators should access the dashboard.
+
+Use proper authentication, secure password hashing, session protection, and role-based access.
+
+Do not create a publicly accessible admin registration page.
+
+---
+
+### 9. DATABASE DESIGN
+
+Create appropriate MongoDB collections.
+
+Users:
+- _id
+- name
+- email
+- passwordHash
+- role
+- createdAt
+
+Products:
+- _id
+- name
+- slug
+- category
+- description
+- images
+- featured
+- isActive
+- createdAt
+- updatedAt
+
+Categories:
+- _id
+- name
+- slug
+- description
+- image
+- isActive
+
+Enquiries:
+- _id
+- customerName
+- phone
+- email
+- category
+- message
+- status
+- createdAt
+
+QuoteRequests:
+- _id
+- customerName
+- phone
+- email
+- category
+- description
+- quantity
+- location
+- status
+- createdAt
+
+Gallery:
+- _id
+- title
+- category
+- image
+- description
+- createdAt
+
+BusinessSettings:
+- businessName
+- address
+- phone
+- whatsappNumber
+- email
+- location
+- ownerProfiles
+- socialLinks
+
+Add indexes where appropriate and validate all database inputs.
+
+---
+
+### 10. GOOGLE SEO AND LOCAL SEO
+
+SEO is one of the highest priorities.
+
+The website must be designed to help Sahoo Interior Solution appear in relevant Google search results.
+
+Implement:
+
+1. Server-side rendering or static generation.
+2. SEO-friendly URLs.
+3. Unique page titles.
+4. Unique meta descriptions.
+5. Canonical URLs.
+6. XML sitemap.
+7. Robots.txt.
+8. Open Graph metadata.
+9. Twitter card metadata.
+10. Image alt attributes.
+11. Structured data using JSON-LD.
+12. LocalBusiness schema with verified business information.
+13. Product schema where appropriate and accurate.
+14. Breadcrumb navigation.
+15. Internal linking.
+16. Fast loading.
+17. Mobile-first design.
+18. Google Search Console verification support.
+19. Google Analytics integration as an optional configurable feature.
+20. Google Business Profile setup documentation.
+
+Target relevant search phrases naturally, such as:
+
+- Interior solutions near me.
+- Plywood shop near me.
+- Plywood and laminate shop.
+- Aluminium works near me.
+- WPC doors and windows.
+- Melamine polish services.
+- Electrical products.
+- PVC water pipes.
+- CCTV installation services.
+- Interior materials shop.
+
+Do not keyword-stuff pages.
+
+Use the actual business location to create relevant local landing pages only when the business genuinely serves those locations.
+
+Never create fake addresses, fake reviews, fake business locations, or misleading business information.
+
+Do not promise first position on Google.
+
+Prepare the website for indexing and organic search growth.
+
+---
+
+### 11. CYBERSECURITY REQUIREMENTS
+
+Build security into the application from the beginning.
+
+Implement:
+
+- HTTPS.
+- Secure HTTP headers.
+- Content Security Policy.
+- Secure cookies.
+- Password hashing using Argon2id or bcrypt.
+- Input validation.
+- Server-side authorization.
+- MongoDB injection prevention.
+- XSS prevention.
+- CSRF protection where applicable.
+- Rate limiting.
+- Spam protection.
+- Login attempt restrictions.
+- Secure file upload validation.
+- File type and file size restrictions.
+- Environment variable protection.
+- Database access restrictions.
+- Secure error handling.
+- Dependency vulnerability checking.
+- Regular backup documentation.
+
+Do not expose secrets in the GitHub repository.
+
+Create a .env.example file with placeholder values only.
+
+Never claim the application is impossible to hack.
+
+---
+
+### 12. RESPONSIVE DESIGN
+
+The website must work properly on:
+
+- Android smartphones.
+- iPhones.
+- iPads.
+- Android tablets.
+- Windows laptops.
+- Windows desktops.
+- MacBooks.
+- iMacs.
+- Large monitors.
+
+Requirements:
+
+- Mobile-first CSS.
+- Responsive navigation.
+- Responsive image layouts.
+- Responsive cards.
+- Touch-friendly buttons.
+- Proper font sizes.
+- No horizontal overflow.
+- Mobile-friendly forms.
+- Optimized photographs.
+
+Test at common viewport sizes:
+
+320px, 375px, 390px, 430px, 768px, 1024px, 1366px, 1440px and 1920px.
+
+---
+
+### 13. PERFORMANCE
+
+Optimize the website for speed.
+
+Implement:
+
+- Image optimization.
+- Lazy loading.
+- Code splitting.
+- Proper caching.
+- Minification.
+- Optimized fonts.
+- Reduced unnecessary JavaScript.
+- Efficient database queries.
+- Appropriate loading indicators.
+- Error and empty states.
+
+Aim for strong Core Web Vitals and good Lighthouse scores.
+
+---
+
+### 14. ACCESSIBILITY
+
+Follow WCAG accessibility principles.
+
+Include:
+- Semantic HTML.
+- Keyboard navigation.
+- Visible focus indicators.
+- Accessible forms.
+- Image alternative text.
+- Proper contrast.
+- Accessible menus.
+- Screen-reader-friendly labels.
+
+---
+
+### 15. PROJECT STRUCTURE
+
+Create a clean, maintainable project structure.
+
+Separate:
+- Components.
+- Pages/routes.
+- Layouts.
+- Backend APIs.
+- Database models.
+- Authentication.
+- Validation.
+- Utilities.
+- Styles.
+- Public images.
+- SEO configuration.
+- Tests.
+
+Avoid putting the entire application into one file.
+
+Use reusable components and maintainable code.
+
+---
+
+### 16. TESTING
+
+Test the complete application.
+
+Frontend:
+- All pages.
+- Navigation.
+- Mobile responsiveness.
+- Forms.
+- Product filters.
+- WhatsApp links.
+- Email links.
+
+Backend:
+- API endpoints.
+- Authentication.
+- Authorization.
+- Database operations.
+- Input validation.
+- File uploads.
+
+Security:
+- Unauthorized admin access.
+- Invalid login attempts.
+- Malicious input.
+- File upload restrictions.
+- Rate limiting.
+
+SEO:
+- Page metadata.
+- Sitemap.
+- Robots.txt.
+- Structured data.
+- Canonical URLs.
+
+Use appropriate automated tests and manually verify the main customer journeys.
+
+---
+
+### 17. DEPLOYMENT
+
+Prepare the complete website for production deployment.
+
+Recommended:
+- Frontend and server: Vercel or Render.
+- Database: MongoDB Atlas.
+- Domain: Custom business domain.
+- Images: Cloudinary or another suitable image host.
+- HTTPS: Enabled.
+
+Provide:
+- Deployment instructions.
+- Environment variable documentation.
+- Database setup.
+- Domain connection steps.
+- Google Search Console setup.
+- Google Business Profile setup.
+- Backup instructions.
+
+---
+
+### 18. FINAL DELIVERABLES
+
+You must deliver:
+
+1. Complete working source code.
+2. Complete responsive frontend.
+3. Functional backend.
+4. MongoDB integration.
+5. Admin dashboard.
+6. Product management.
+7. Customer enquiry system.
+8. WhatsApp integration.
+9. Email integration.
+10. Two owner profile sections.
+11. Gallery.
+12. SEO implementation.
+13. Security implementation.
+14. Testing documentation.
+15. README.md.
+16. .env.example.
+17. Deployment instructions.
+
+---
+
+### 19. DEVELOPMENT RULES
+
+IMPORTANT:
+
+- First inspect the project directory.
+- Create the complete project structure.
+- Implement the website in logical stages.
+- Run the application locally.
+- Install all required dependencies.
+- Fix compilation errors.
+- Fix runtime errors.
+- Test the frontend and backend.
+- Verify database connectivity.
+- Verify all important buttons and links.
+- Verify responsive behaviour.
+- Do not leave nonfunctional buttons.
+- Do not use fake customer reviews.
+- Do not invent business details.
+- Use clearly labelled placeholders for missing information.
+- Do not stop at a design mockup.
+- Do not leave unfinished TODO sections in essential features.
+
+If some information is unavailable, build the feature using configurable placeholders and continue.
+
+### FINAL OBJECTIVE
+
+Deliver a complete, professional, secure, responsive, SEO-ready business website for SAHOO INTERIOR SOLUTION.
+
+The final result must look like a real professional business website created by an experienced human development team, not an ordinary AI-generated template.
+
+The website must help customers discover products, explore services, view the two business owners, request quotations, and contact the business through WhatsApp or email.
+
+Build the actual working application, not merely a plan or design preview.

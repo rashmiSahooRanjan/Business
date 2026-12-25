@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" role="img" aria-label="PVC &amp; Plumbing Materials">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FAF7F1"/>
+      <stop offset="100%" stop-color="#E7EAEB"/>
+    </linearGradient>
+    <filter id="shadow" x="-10%" y="-10%" width="120%" height="120%">
+      <feDropShadow dx="0" dy="14" stdDeviation="16" flood-color="#1E1D1B" flood-opacity="0.11"/>
+    </filter>
+  </defs>
+  <rect width="800" height="600" fill="url(#bg)"/>
+  <rect x="28" y="28" width="744" height="544" fill="none" stroke="#D8CEBE" stroke-width="1"/>
+  <g>
+    <g filter="url(#shadow)">
+      <!-- Clean isometric pipe composition -->
+      <rect x="128" y="150" width="320" height="46" rx="6" fill="#F4F1EB" stroke="#C8BFB1" stroke-width="1.5"/>
+      <rect x="128" y="150" width="320" height="12" fill="#FFFFFF" opacity="0.7"/>
+      <rect x="424" y="138" width="68" height="70" rx="8" fill="#DFD9CE" stroke="#B7AEA0" stroke-width="1.5"/>
+      <rect x="436" y="198" width="44" height="145" rx="4" fill="#F4F1EB" stroke="#C8BFB1" stroke-width="1.5"/>
+      <!-- Lower drainage pipe -->
+      <rect x="180" y="330" width="480" height="58" rx="6" fill="#DCE1E5" stroke="#A6B0B8" stroke-width="1.5"/>
+      <rect x="180" y="330" width="480" height="14" fill="#FFFFFF" opacity="0.6"/>
+      <rect x="255" y="316" width="34" height="86" rx="5" fill="#C9D0D6" stroke="#9EA9B2" stroke-width="1.5"/>
+      <!-- Brass Valve Accent -->
+      <rect x="526" y="192" width="128" height="40" rx="5" fill="#E8E3DA" stroke="#B7AEA0" stroke-width="1.5"/>
+      <rect x="568" y="176" width="44" height="72" rx="6" fill="#B38E4F" stroke="#85652E" stroke-width="1.5"/>
+      <rect x="546" y="158" width="88" height="12" rx="4" fill="#A12A20"/>
+      <circle cx="590" cy="212" r="9" fill="#FAF8F4" opacity="0.6"/>
+    </g></g>
+  <text x="58" y="518" font-family="Georgia, serif" font-size="27" font-weight="600" fill="#1E1D1B">PVC &amp; Plumbing Materials</text>
+  <text x="58" y="544" font-family="'Segoe UI', Arial, sans-serif" font-size="13" letter-spacing="2.2" fill="#58534B">CPVC · UPVC PIPES · FITTINGS &amp; VALVES</text>
+  <line x1="58" y1="486" x2="132" y2="486" stroke="#B38E4F" stroke-width="2"/>
+</svg>

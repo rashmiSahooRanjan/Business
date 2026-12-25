@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" role="img" aria-label="Colours &amp; Paints">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FAF7F1"/>
+      <stop offset="100%" stop-color="#ECE5D8"/>
+    </linearGradient>
+    <filter id="shadow" x="-10%" y="-10%" width="120%" height="120%">
+      <feDropShadow dx="0" dy="14" stdDeviation="16" flood-color="#1E1D1B" flood-opacity="0.11"/>
+    </filter>
+  </defs>
+  <rect width="800" height="600" fill="url(#bg)"/>
+  <rect x="28" y="28" width="744" height="544" fill="none" stroke="#D8CEBE" stroke-width="1"/>
+  <g>
+    <g filter="url(#shadow)" transform="translate(215, 78)">
+      <rect x="0" y="70" width="96" height="285" rx="6" transform="rotate(-18 48 340)" fill="#F7F3EC" stroke="#E0D6C6"/>
+      <rect x="44" y="52" width="96" height="295" rx="6" transform="rotate(-8 92 340)" fill="#DDD1BE"/>
+      <rect x="98" y="42" width="98" height="305" rx="6" transform="rotate(2 147 340)" fill="#BFA88B"/>
+      <rect x="155" y="48" width="98" height="300" rx="6" transform="rotate(12 204 340)" fill="#8E6044"/>
+      <rect x="212" y="66" width="96" height="286" rx="6" transform="rotate(22 260 340)" fill="#3B3732"/>
+      <rect x="255" y="96" width="90" height="255" rx="6" transform="rotate(30 300 340)" fill="#A1362A" opacity="0.92"/>
+      <circle cx="176" cy="342" r="9" fill="#B38E4F"/>
+      <circle cx="176" cy="342" r="4" fill="#FAF7F1"/>
+    </g>
+    <g opacity="0.55">
+      <rect x="570" y="90" width="142" height="190" rx="4" fill="#EAE2D6" stroke="#CFC4B2"/>
+      <rect x="588" y="108" width="106" height="58" fill="#FAF8F4"/>
+      <rect x="588" y="176" width="106" height="42" fill="#D4C7B4"/>
+      <rect x="588" y="228" width="106" height="34" fill="#7C5336"/>
+    </g></g>
+  <text x="58" y="518" font-family="Georgia, serif" font-size="27" font-weight="600" fill="#1E1D1B">Colours &amp; Paints</text>
+  <text x="58" y="544" font-family="'Segoe UI', Arial, sans-serif" font-size="13" letter-spacing="2.2" fill="#8E6044">ARCHITECTURAL SWATCH LIBRARY</text>
+  <line x1="58" y1="486" x2="132" y2="486" stroke="#B38E4F" stroke-width="2"/>
+</svg>

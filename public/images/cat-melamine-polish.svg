@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" role="img" aria-label="Melamine Polish">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FAF7F1"/>
+      <stop offset="100%" stop-color="#EDE4D6"/>
+    </linearGradient>
+    <filter id="shadow" x="-10%" y="-10%" width="120%" height="120%">
+      <feDropShadow dx="0" dy="14" stdDeviation="16" flood-color="#1E1D1B" flood-opacity="0.11"/>
+    </filter>
+  </defs>
+  <rect width="800" height="600" fill="url(#bg)"/>
+  <rect x="28" y="28" width="744" height="544" fill="none" stroke="#D8CEBE" stroke-width="1"/>
+  <g>
+    <g filter="url(#shadow)">
+      <rect x="118" y="92" width="564" height="340" rx="8" fill="#5D3921"/>
+      <path d="M118 148 Q300 120 480 156 T682 132 L682 178 Q460 158 290 198 T118 184 Z" fill="#73482B" opacity="0.7"/>
+      <path d="M118 242 Q280 218 460 250 T682 225 L682 276 Q510 264 310 296 T118 282 Z" fill="#4A2C18" opacity="0.6"/>
+      <path d="M118 338 Q330 308 520 348 T682 326 L682 380 Q460 358 270 392 T118 378 Z" fill="#7C5032" opacity="0.55"/>
+      <!-- Satin reflection sweep -->
+      <polygon points="118,92 380,92 245,432 118,432" fill="#FFFFFF" opacity="0.09"/>
+      <polygon points="415,92 485,92 350,432 280,432" fill="#FFFFFF" opacity="0.07"/>
+      <!-- Swatch strip comparing Matte / Satin / Gloss -->
+      <rect x="155" y="135" width="145" height="254" rx="4" fill="#8C603E" opacity="0.72" stroke="#CBA96D" stroke-width="0.8"/>
+      <rect x="328" y="135" width="145" height="254" rx="4" fill="#6D4427" opacity="0.85" stroke="#CBA96D" stroke-width="0.8"/>
+      <rect x="501" y="135" width="145" height="254" rx="4" fill="#4E2D17" stroke="#CBA96D" stroke-width="0.8"/>
+      <polygon points="501,135 595,135 540,389 501,389" fill="#FFFFFF" opacity="0.14"/>
+      <text x="227" y="370" text-anchor="middle" font-family="'Segoe UI', Arial" font-size="11" letter-spacing="2" fill="#FAF7F1">MATTE</text>
+      <text x="400" y="370" text-anchor="middle" font-family="'Segoe UI', Arial" font-size="11" letter-spacing="2" fill="#FAF7F1">SATIN</text>
+      <text x="573" y="370" text-anchor="middle" font-family="'Segoe UI', Arial" font-size="11" letter-spacing="2" fill="#FAF7F1">GLOSS</text>
+    </g></g>
+  <text x="58" y="518" font-family="Georgia, serif" font-size="27" font-weight="600" fill="#1E1D1B">Melamine Polish</text>
+  <text x="58" y="544" font-family="'Segoe UI', Arial, sans-serif" font-size="13" letter-spacing="2.2" fill="#5D3921">SATIN &amp; GLOSS PROTECTIVE TIMBER FINISHES</text>
+  <line x1="58" y1="486" x2="132" y2="486" stroke="#B38E4F" stroke-width="2"/>
+</svg>

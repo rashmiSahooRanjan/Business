@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" role="img" aria-label="Plywood &amp; Blockboards">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FAF7F1"/>
+      <stop offset="100%" stop-color="#EFE6D8"/>
+    </linearGradient>
+    <filter id="shadow" x="-10%" y="-10%" width="120%" height="120%">
+      <feDropShadow dx="0" dy="14" stdDeviation="16" flood-color="#1E1D1B" flood-opacity="0.11"/>
+    </filter>
+  </defs>
+  <rect width="800" height="600" fill="url(#bg)"/>
+  <rect x="28" y="28" width="744" height="544" fill="none" stroke="#D8CEBE" stroke-width="1"/>
+  <g>
+    <g filter="url(#shadow)">
+      
+          <polygon points="140,135 550,99 650,145 240,181" fill="#B88E65" stroke="#8C623D" stroke-width="1"/>
+          <polygon points="140,135 240,181 240,197 140,151" fill="#E3C9A8" stroke="#8C623D" stroke-width="0.8"/>
+          <polygon points="240,181 650,145 650,161 240,197" fill="#D5B28B" stroke="#7A5233" stroke-width="0.8"/>
+          <line x1="240" y1="187" x2="650" y2="151" stroke="#8A5E3B" stroke-width="1.3"/>
+          <line x1="240" y1="192" x2="650" y2="156" stroke="#6E472A" stroke-width="1.1"/>
+          <polygon points="148,167 558,131 658,177 248,213" fill="#C8A078" stroke="#8C623D" stroke-width="1"/>
+          <polygon points="148,167 248,213 248,229 148,183" fill="#E3C9A8" stroke="#8C623D" stroke-width="0.8"/>
+          <polygon points="248,213 658,177 658,193 248,229" fill="#D5B28B" stroke="#7A5233" stroke-width="0.8"/>
+          <line x1="248" y1="219" x2="658" y2="183" stroke="#8A5E3B" stroke-width="1.3"/>
+          <line x1="248" y1="224" x2="658" y2="188" stroke="#6E472A" stroke-width="1.1"/>
+          <polygon points="140,199 550,163 650,209 240,245" fill="#B88E65" stroke="#8C623D" stroke-width="1"/>
+          <polygon points="140,199 240,245 240,261 140,215" fill="#E3C9A8" stroke="#8C623D" stroke-width="0.8"/>
+          <polygon points="240,245 650,209 650,225 240,261" fill="#D5B28B" stroke="#7A5233" stroke-width="0.8"/>
+          <line x1="240" y1="251" x2="650" y2="215" stroke="#8A5E3B" stroke-width="1.3"/>
+          <line x1="240" y1="256" x2="650" y2="220" stroke="#6E472A" stroke-width="1.1"/>
+          <polygon points="148,231 558,195 658,241 248,277" fill="#C8A078" stroke="#8C623D" stroke-width="1"/>
+          <polygon points="148,231 248,277 248,293 148,247" fill="#E3C9A8" stroke="#8C623D" stroke-width="0.8"/>
+          <polygon points="248,277 658,241 658,257 248,293" fill="#D5B28B" stroke="#7A5233" stroke-width="0.8"/>
+          <line x1="248" y1="283" x2="658" y2="247" stroke="#8A5E3B" stroke-width="1.3"/>
+          <line x1="248" y1="288" x2="658" y2="252" stroke="#6E472A" stroke-width="1.1"/>
+          <polygon points="140,263 550,227 650,273 240,309" fill="#B88E65" stroke="#8C623D" stroke-width="1"/>
+          <polygon points="140,263 240,309 240,325 140,279" fill="#E3C9A8" stroke="#8C623D" stroke-width="0.8"/>
+          <polygon points="240,309 650,273 650,289 240,325" fill="#D5B28B" stroke="#7A5233" stroke-width="0.8"/>
+          <line x1="240" y1="315" x2="650" y2="279" stroke="#8A5E3B" stroke-width="1.3"/>
+          <line x1="240" y1="320" x2="650" y2="284" stroke="#6E472A" stroke-width="1.1"/>
+          <polygon points="148,295 558,259 658,305 248,341" fill="#C8A078" stroke="#8C623D" stroke-width="1"/>
+          <polygon points="148,295 248,341 248,357 148,311" fill="#E3C9A8" stroke="#8C623D" stroke-width="0.8"/>
+          <polygon points="248,341 658,305 658,321 248,357" fill="#D5B28B" stroke="#7A5233" stroke-width="0.8"/>
+          <line x1="248" y1="347" x2="658" y2="311" stroke="#8A5E3B" stroke-width="1.3"/>
+          <line x1="248" y1="352" x2="658" y2="316" stroke="#6E472A" stroke-width="1.1"/>
+          <polygon points="140,327 550,291 650,337 240,373" fill="#B88E65" stroke="#8C623D" stroke-width="1"/>
+          <polygon points="140,327 240,373 240,389 140,343" fill="#E3C9A8" stroke="#8C623D" stroke-width="0.8"/>
+          <polygon points="240,373 650,337 650,353 240,389" fill="#D5B28B" stroke="#7A5233" stroke-width="0.8"/>
+          <line x1="240" y1="379" x2="650" y2="343" stroke="#8A5E3B" stroke-width="1.3"/>
+          <line x1="240" y1="384" x2="650" y2="348" stroke="#6E472A" stroke-width="1.1"/>
+    </g></g>
+  <text x="58" y="518" font-family="Georgia, serif" font-size="27" font-weight="600" fill="#1E1D1B">Plywood &amp; Blockboards</text>
+  <text x="58" y="544" font-family="'Segoe UI', Arial, sans-serif" font-size="13" letter-spacing="2.2" fill="#6E472A">LAYERED STRUCTURAL SHEET STOCK</text>
+  <line x1="58" y1="486" x2="132" y2="486" stroke="#B38E4F" stroke-width="2"/>
+</svg>

@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" role="img" aria-label="Exterior Plastering">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FAF7F1"/>
+      <stop offset="100%" stop-color="#ECE6DC"/>
+    </linearGradient>
+    <filter id="sh" x="-10%" y="-10%" width="120%" height="120%">
+      <feDropShadow dx="0" dy="12" stdDeviation="14" flood-color="#1E1D1B" flood-opacity="0.11"/>
+    </filter>
+  </defs>
+  <rect width="800" height="600" fill="url(#bg)"/>
+  <rect x="26" y="26" width="748" height="548" fill="none" stroke="#D8CEBE" stroke-width="1"/>
+  <g filter="url(#sh)">
+    <rect x="118" y="102" width="564" height="314" rx="4" fill="#EFE9DF" stroke="#C8BCA8" stroke-width="1.5"/>
+    <!-- Raw brickwork on left revealing plastered finish on right -->
+    <rect x="118" y="102" width="246" height="314" fill="#D5C8B7"/>
+    
+      <rect x="132" y="122" width="84" height="34" rx="2" fill="#B66B4F" stroke="#8C4B34"/>
+      <rect x="226" y="122" width="84" height="34" rx="2" fill="#C4785B" stroke="#8C4B34"/>
+      <rect x="162" y="166" width="84" height="34" rx="2" fill="#B66B4F" stroke="#8C4B34"/>
+      <rect x="256" y="166" width="84" height="34" rx="2" fill="#C4785B" stroke="#8C4B34"/>
+      <rect x="132" y="210" width="84" height="34" rx="2" fill="#B66B4F" stroke="#8C4B34"/>
+      <rect x="226" y="210" width="84" height="34" rx="2" fill="#C4785B" stroke="#8C4B34"/>
+      <rect x="162" y="254" width="84" height="34" rx="2" fill="#B66B4F" stroke="#8C4B34"/>
+      <rect x="256" y="254" width="84" height="34" rx="2" fill="#C4785B" stroke="#8C4B34"/>
+      <rect x="132" y="298" width="84" height="34" rx="2" fill="#B66B4F" stroke="#8C4B34"/>
+      <rect x="226" y="298" width="84" height="34" rx="2" fill="#C4785B" stroke="#8C4B34"/>
+      <rect x="162" y="342" width="84" height="34" rx="2" fill="#B66B4F" stroke="#8C4B34"/>
+      <rect x="256" y="342" width="84" height="34" rx="2" fill="#C4785B" stroke="#8C4B34"/>
+    <path d="M352 102 Q390 210 342 300 T370 416 L682 416 L682 102 Z" fill="#E3DDD2" stroke="#B7AEA0" stroke-width="2"/>
+    <!-- Clean trowel graphic -->
+    <g transform="translate(476, 218) rotate(-22)">
+      <polygon points="0,34 118,0 132,74 12,84" fill="#CFC7B9" stroke="#58534B" stroke-width="2"/>
+      <rect x="-54" y="34" width="60" height="18" rx="8" fill="#7A5033"/>
+    </g></g>
+  <line x1="56" y1="484" x2="126" y2="484" stroke="#B38E4F" stroke-width="2.2"/>
+  <text x="56" y="516" font-family="Georgia, serif" font-size="25" font-weight="600" fill="#1E1D1B">Exterior Plastering</text>
+  <text x="56" y="542" font-family="'Segoe UI', Arial, sans-serif" font-size="12" letter-spacing="2" fill="#8C4B34">CIVIL WORK · SMOOTH AND TEXTURED CEMENT COATS</text>
+</svg>

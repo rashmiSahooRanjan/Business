@@ -1,0 +1,46 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  body {
+    background-color: #faf8f4;
+    color: #1e1d1b;
+    overflow-x: hidden;
+  }
+
+  ::selection {
+    background-color: #e7dfd2;
+    color: #1e1d1b;
+  }
+}
+
+.section-eyebrow {
+  @apply text-xs font-semibold uppercase tracking-[0.2em] text-gold-dark;
+}
+
+.section-heading {
+  @apply font-serif text-3xl sm:text-4xl font-semibold tracking-tight text-charcoal leading-[1.18];
+}
+
+.btn-primary {
+  @apply inline-flex items-center justify-center gap-2 rounded-md bg-charcoal px-6 py-3 text-sm font-medium text-ivory transition-colors hover:bg-wood-dark focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-gold;
+}
+
+.btn-secondary {
+  @apply inline-flex items-center justify-center gap-2 rounded-md border border-stone-250 bg-white px-6 py-3 text-sm font-medium text-charcoal transition-colors hover:bg-parchment focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-gold;
+}
+
+.btn-whatsapp {
+  @apply inline-flex items-center justify-center gap-2 rounded-md bg-[#1F7A4D] px-6 py-3 text-sm font-medium text-white transition-colors hover:bg-[#196640] focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-[#1F7A4D];
+}
+
+.input-field {
+  @apply w-full rounded-md border border-stone-250 bg-white px-3.5 py-2.5 text-sm text-charcoal placeholder:text-charcoal-muted/60 focus:border-wood focus:outline-none focus:ring-2 focus:ring-gold/30 transition-colors;
+}

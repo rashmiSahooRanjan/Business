@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" role="img" aria-label="Decorative Laminates">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FAF7F1"/>
+      <stop offset="100%" stop-color="#ECE6DC"/>
+    </linearGradient>
+    <filter id="shadow" x="-10%" y="-10%" width="120%" height="120%">
+      <feDropShadow dx="0" dy="14" stdDeviation="16" flood-color="#1E1D1B" flood-opacity="0.11"/>
+    </filter>
+  </defs>
+  <rect width="800" height="600" fill="url(#bg)"/>
+  <rect x="28" y="28" width="744" height="544" fill="none" stroke="#D8CEBE" stroke-width="1"/>
+  <g>
+    <g filter="url(#shadow)">
+      <rect x="120" y="96" width="128" height="310" rx="5" fill="#F2ECE3" stroke="#D3C8B7"/>
+      <rect x="266" y="76" width="128" height="330" rx="5" fill="#C9A882" stroke="#A6825D"/>
+      <path d="M278 96 Q310 180 284 260 T305 390" fill="none" stroke="#9D764E" stroke-width="2" opacity="0.45"/>
+      <path d="M320 90 Q355 200 326 300 T345 395" fill="none" stroke="#8F6943" stroke-width="1.6" opacity="0.4"/>
+      <rect x="412" y="106" width="128" height="300" rx="5" fill="#6F4C33" stroke="#533723"/>
+      <path d="M428 118 Q460 210 434 300 T455 394" fill="none" stroke="#472E1C" stroke-width="2.2" opacity="0.5"/>
+      <path d="M478 115 Q512 225 486 310 T508 394" fill="none" stroke="#8D6648" stroke-width="1.5" opacity="0.35"/>
+      <rect x="558" y="128" width="122" height="278" rx="5" fill="#2B2927"/>
+      <rect x="572" y="142" width="94" height="250" fill="none" stroke="#B38E4F" stroke-width="0.9" opacity="0.5"/>
+      <rect x="120" y="422" width="560" height="20" rx="2" fill="#D8CEBE"/>
+    </g></g>
+  <text x="58" y="518" font-family="Georgia, serif" font-size="27" font-weight="600" fill="#1E1D1B">Decorative Laminates</text>
+  <text x="58" y="544" font-family="'Segoe UI', Arial, sans-serif" font-size="13" letter-spacing="2.2" fill="#6F4C33">WOOD-GRAIN · MATTE · TEXTURED HPL</text>
+  <line x1="58" y1="486" x2="132" y2="486" stroke="#B38E4F" stroke-width="2"/>
+</svg>

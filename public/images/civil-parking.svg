@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" role="img" aria-label="Parking Area Construction">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FAF7F1"/>
+      <stop offset="100%" stop-color="#EAE5DC"/>
+    </linearGradient>
+    <filter id="sh" x="-10%" y="-10%" width="120%" height="120%">
+      <feDropShadow dx="0" dy="12" stdDeviation="14" flood-color="#1E1D1B" flood-opacity="0.11"/>
+    </filter>
+  </defs>
+  <rect width="800" height="600" fill="url(#bg)"/>
+  <rect x="26" y="26" width="748" height="548" fill="none" stroke="#D8CEBE" stroke-width="1"/>
+  <g filter="url(#sh)">
+    <polygon points="104,406 238,242 562,242 696,406" fill="#C9C0B2" stroke="#9B907E" stroke-width="1.5"/>
+    <line x1="190" y1="406" x2="290" y2="242" stroke="#FAF8F4" stroke-width="4" stroke-dasharray="14 10"/>
+    <line x1="610" y1="406" x2="510" y2="242" stroke="#FAF8F4" stroke-width="4" stroke-dasharray="14 10"/>
+    <!-- Covered parking canopy frame -->
+    <rect x="196" y="114" width="408" height="22" rx="3" fill="#2D2B27"/>
+    <rect x="196" y="136" width="408" height="8" fill="#B38E4F"/>
+    <rect x="218" y="144" width="16" height="162" fill="#3B3835"/>
+    <rect x="566" y="144" width="16" height="162" fill="#3B3835"/>
+    <rect x="272" y="348" width="256" height="14" rx="2" fill="#8C623D" opacity="0.55"/></g>
+  <line x1="56" y1="484" x2="126" y2="484" stroke="#B38E4F" stroke-width="2.2"/>
+  <text x="56" y="516" font-family="Georgia, serif" font-size="25" font-weight="600" fill="#1E1D1B">Parking Area Construction</text>
+  <text x="56" y="542" font-family="'Segoe UI', Arial, sans-serif" font-size="12" letter-spacing="2" fill="#4E4A44">CIVIL WORK · DRIVEWAYS, RAMPS AND PAVING</text>
+</svg>
