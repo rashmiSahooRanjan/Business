@@ -2,7 +2,7 @@
 
 Production-ready full-stack business website for **SAHOO INTERIOR SOLUTION** (Mahanga, Cuttack, Odisha), built with **Next.js 15 (App Router), React 19, TypeScript, Tailwind CSS, Framer Motion, MongoDB Atlas (Mongoose), Zod, Nodemailer, and secure JWT cookie authentication**.
 
-- **Render Deployment Url**:
+- **Render Deployment Url**: https://sahoo-interior-solution.onrender.com
 - **Netlify Deployment Url**: https://sahoointeriorsolution.netlify.app/ 
 ---
 
